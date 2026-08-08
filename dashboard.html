@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — ABTalks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body data-page="dashboard">
+
+<div class="page">
+  <main class="app-main">
+    <div class="container">
+      <header class="app-header">
+        <div class="greeting-block">
+          <p class="eyebrow">ABTalks</p>
+          <h1 data-greeting>Good evening, Aisha</h1>
+        </div>
+        <div class="avatar">A</div>
+      </header>
+
+      <div class="banner hidden" data-banner>
+        <span class="icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg>
+        </span>
+        <p></p>
+      </div>
+
+      <section class="streak-card card">
+        <div class="streak-main">
+          <div class="streak-flame">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF9142" stroke-width="1.8"><path d="M12 2c1 3-2 4-2 7a4 4 0 0 0 8 0c0-1-.5-2-1-2 1 4-1 6-3 6a4 4 0 0 1-4-4c0-3 3-4 2-7Z"/></svg>
+          </div>
+          <div>
+            <div class="streak-count"><span data-streak>11</span></div>
+            <div class="streak-label">night streak</div>
+          </div>
+        </div>
+        <div class="shields">
+          <div class="shield-icons">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C9CFF" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C9CFF" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/></svg>
+          </div>
+          <span data-shields>2</span> Streak Shields
+        </div>
+      </section>
+
+      <section class="today-card card">
+        <div class="card-top">
+          <span class="track-pill">DSA Track</span>
+          <span class="day-pill" data-today-label>Day 12 · tonight</span>
+        </div>
+        <h3 data-today-title>Merge Intervals</h3>
+        <p class="desc">One task, sized for tonight. Read it, build it, push proof before you sleep.</p>
+        <div class="meta-row">
+          <span>~45 min</span>
+          <span>·</span>
+          <span>Medium</span>
+        </div>
+        <a href="/day/12" class="btn btn-primary btn-block" style="margin-top:16px;">Start tonight's task →</a>
+      </section>
+
+      <section class="trail-section">
+        <h2>Your 60 nights</h2>
+        <p class="section-sub">Scroll to see the whole run — tonight is lit up.</p>
+        <div class="trail-scroll">
+          <div class="trail" data-trail></div>
+        </div>
+        <ul class="trail-legend">
+          <li><span class="swatch done"></span>Done</li>
+          <li><span class="swatch shielded"></span>Shielded</li>
+          <li><span class="swatch missed"></span>Missed</li>
+          <li><span class="swatch today"></span>Tonight</li>
+          <li><span class="swatch upcoming"></span>Upcoming</li>
+        </ul>
+      </section>
+
+      <section class="completion">
+        <svg class="ring" viewBox="0 0 76 76">
+          <circle cx="38" cy="38" r="32" fill="none" stroke="#262C4D" stroke-width="7"/>
+          <circle data-ring-fg cx="38" cy="38" r="32" fill="none" stroke="#FF9142" stroke-width="7"
+            stroke-linecap="round" transform="rotate(-90 38 38)"/>
+        </svg>
+        <div class="completion-text">
+          <b data-completion-pct>18%</b>
+          <span data-completion-frac>11/60 nights</span>
+          <span>overall completion</span>
+        </div>
+      </section>
+
+      <section class="standing">
+        <h2>Standing &amp; achievements</h2>
+        <ul class="badges" data-badges></ul>
+        <div class="empty-state hidden" data-badges-empty>
+          No badges yet — your first submission unlocks "First push."
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <nav class="bottom-nav">
+    <div class="container">
+      <a class="nav-item" href="/">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>
+        Home
+      </a>
+      <a class="nav-item is-active" href="/dashboard">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+        Dashboard
+      </a>
+      <a class="nav-item" href="/day/12">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        Tonight
+      </a>
+    </div>
+  </nav>
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>

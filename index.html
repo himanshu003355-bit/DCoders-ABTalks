@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABTalks — Build tonight. Get seen tomorrow.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body data-page="landing">
+
+<div class="page">
+  <div class="container">
+    <header class="topbar">
+      <div class="logo"><span>ABTalks</span><span class="dot">●</span></div>
+      <a href="/dashboard" class="btn btn-ghost btn-sm">Log in</a>
+    </header>
+  </div>
+
+  <main class="app-main" style="padding-bottom:0;">
+    <div class="container">
+      <section class="hero">
+        <p class="eyebrow">ABTalks · 60-Day Challenge</p>
+        <h1>Build tonight.<br>Get seen tomorrow.</h1>
+        <p class="hero-sub">Pick a track, ship one thing every night for 60 nights, and prove it with a commit and a post. Recruiters watch the streak — not just the resume.</p>
+        <div class="hero-cta">
+          <a href="/dashboard" class="btn btn-primary">Start your streak →</a>
+          <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
+        </div>
+
+        <div class="trail-wrap">
+          <div class="trail-caption">
+            <span>An example run</span>
+            <strong>7 nights in</strong>
+          </div>
+          <div class="trail-scroll">
+            <div class="trail" data-hero-trail aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works">
+        <p class="section-label">How it works</p>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">01</span>
+            <div>
+              <h3>Pick your track</h3>
+              <p>DSA, web dev, or your own project — one lane, 60 nights.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">02</span>
+            <div>
+              <h3>Build every night</h3>
+              <p>One task a night, sized for after class and before sleep.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">03</span>
+            <div>
+              <h3>Prove it, publicly</h3>
+              <p>A commit and a post. Your streak becomes visible work.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <p class="section-label">What counts as proof</p>
+        <div class="proof-cards">
+          <div class="proof-card">
+            <div class="icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.7 3.8 5.6 4.1 5.6 4.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.2 10.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V22"/></svg>
+            </div>
+            <h4>GitHub commit</h4>
+            <p>Real code, pushed the night you wrote it.</p>
+          </div>
+          <div class="proof-card">
+            <div class="icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg>
+            </div>
+            <h4>LinkedIn post</h4>
+            <p>A short write-up so your network sees the work.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat"><b>60</b><span>nights per cohort</span></div>
+        <div class="stat"><b>2</b><span>Streak Shields to start</span></div>
+        <div class="stat"><b>~45m</b><span>avg. task length</span></div>
+      </section>
+
+      <section class="final-cta">
+        <h2>Your first night starts whenever you're ready.</h2>
+        <p>No signup friction to look around — jump straight into a live dashboard.</p>
+        <a href="/dashboard" class="btn btn-primary">Start your streak →</a>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; width:100%;">
+      <span>ABTalks</span>
+      <span>Built for the 60-day challenge</span>
+    </div>
+  </footer>
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>
