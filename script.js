@@ -13,7 +13,7 @@ const TOTAL_DAYS = 60;
 
 /** Base mock student — a normal, healthy-streak state. */
 const BASE_STUDENT = {
-  name: "Aisha",
+  name: "Himanshu",
   track: "DSA Track",
   streak: 11,
   shieldsAvailable: 2,
